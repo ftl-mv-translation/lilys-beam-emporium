@@ -4,6 +4,13 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-12-07 16:18+0000\n"
+"Last-Translator: Weblate Admin <arb@hyperq.be>\n"
+"Language-Team: German <https://weblate.hyperq.be/projects/lilys-beam-"
+"emporium/dataevents_special_storagexmlappend/de/>\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: src-en/data/events_special_storage.xml.append:6
 msgid ""
@@ -44,6 +51,7 @@ msgid ""
 msgstr "Doch nicht."
 
 #: src-en/data/events_special_storage.xml.append:40
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LILY_MENU\"]/choice[6]/text"
 msgstr "Doch nicht."
@@ -64,6 +72,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:63
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LILY_QUESTS\"]/choice[3]/text"
 msgstr "Doch nicht."
@@ -156,6 +165,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:136
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LILY_QUESTS_AETHER\"]/choice[15]/text"
 msgstr "Doch nicht."
@@ -281,6 +291,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:374
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LILY_QUESTS_AETHER_SUBMIT\"]/choice[24]/text"
 msgstr "Doch nicht."
@@ -382,6 +393,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:519
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LILY_QUESTS_AETHER_REDEEM\"]/choice[19]/text"
 msgstr "Doch nicht."
@@ -462,6 +474,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:600
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"STORAGE_CHECK_LILY_JOIN_FIRST\"]/choice[6]/text"
 msgstr "Doch nicht."
@@ -488,6 +501,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:623
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"STORAGE_CHECK_LILY_JOIN_SECOND\"]/choice[2]/text"
 msgstr "Doch nicht."
@@ -514,6 +528,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:644
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"STORAGE_CHECK_LILY_JOIN_RHYMES\"]/choice[2]/text"
 msgstr "Doch nicht."
@@ -540,6 +555,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:663
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$/dummyroot/FTL/event[@name=\"STORAGE_CHECK_LILY_JOIN_FREE\"]/choice[2]/text"
 msgstr "Doch nicht."
@@ -589,6 +605,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:706
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LILY_JOIN_PAY\"]/choice[4]/text"
 msgstr "Doch nicht."
@@ -913,6 +930,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1015
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_LILY_SIREN_VAMP\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -939,6 +957,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1044
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_LILY_SIREN_BUFF\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -965,6 +984,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1074
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_LILY_SIREN_DAMAGE\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -1000,6 +1020,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:1108
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"STORAGE_CHECK_LAB_LILY_SIREN_HARPY_MIND\"]/choice[@req=\"pilot\"]/text"
 msgstr "Doch nicht."
@@ -1082,6 +1103,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1178
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_SUNSET_H\"]/choice[3]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1146,6 +1168,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1222
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_SUNSET_P\"]/choice[3]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1210,6 +1233,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1266
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_SUNSET_B\"]/choice[3]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1325,6 +1349,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1350
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_EVENTIDE_L\"]/choice[4]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1416,6 +1441,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1413
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_EVENTIDE_B\"]/choice[4]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1507,6 +1533,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1477
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_EVENTIDE_P\"]/choice[4]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1598,6 +1625,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1539
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_EVENTIDE_H\"]/choice[4]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1680,6 +1708,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1604
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_AKATSUKI_B\"]/choice[3]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1744,6 +1773,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1648
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_AKATSUKI_F\"]/choice[3]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1808,6 +1838,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1692
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_AKATSUKI_S\"]/choice[3]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -1956,6 +1987,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1801
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_TOGGLE_SYRINGE\"]/choice[5]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -2192,6 +2224,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:1984
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_AMP_SIPHON_0\"]/choice[5]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -2310,6 +2343,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2066
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_AMP_SIPHON_1\"]/choice[5]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -2428,6 +2462,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2147
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_AMP_SIPHON_2\"]/choice[5]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -2546,6 +2581,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2228
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_AMP_SIPHON_3\"]/choice[5]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -2664,6 +2700,7 @@ msgid ""
 msgstr "Fortfahren..."
 
 #: src-en/data/events_special_storage.xml.append:2309
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_LILY_BEAM_AMP_SIPHON_OD\"]/choice[5]/text"
 msgstr "Kehre zum Toggle Menu zurück"
@@ -2691,6 +2728,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2337
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[1]/event/text"
 msgstr "Du aktivierst das Kampfaugment."
@@ -2701,6 +2739,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2349
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[1]/event/choice/text"
 msgstr "Weiter zum Kampf!"
@@ -2711,6 +2750,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2358
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[2]/event/text"
 msgstr "Du aktivierst das Kampfaugment."
@@ -2721,6 +2761,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2370
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[2]/event/choice/text"
 msgstr "Weiter zum Kampf!"
@@ -2731,11 +2772,13 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2379
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[3]/event/text"
 msgstr "Du aktivierst das Kampfaugment."
 
 #: src-en/data/events_special_storage.xml.append:2384
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[3]/event/choice/text"
 msgstr "Weiter zum Kampf!"
@@ -2746,21 +2789,25 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2404
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[4]/event/text"
 msgstr "Du aktivierst das Kampfaugment."
 
 #: src-en/data/events_special_storage.xml.append:2409
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[4]/event/choice/text"
 msgstr "Weiter zum Kampf!"
 
 #: src-en/data/events_special_storage.xml.append:2435
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[5]/text"
 msgstr "Mach dafür etwas anderes."
 
 #: src-en/data/events_special_storage.xml.append:2439
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//event[@name=\"COMBAT_CHECK_AFTERBURNER\"]/choice[6]/text"
 msgstr "Egal, Zeit zu kämpfen!"
@@ -2905,6 +2952,7 @@ msgid ""
 msgstr ""
 
 #: src-en/data/events_special_storage.xml.append:2741
+#, fuzzy
 msgid ""
 "data/events_special_storage.xml.append$//mod:findName[@name=\"STORAGE_CHECK_CLONE_CANNON\"]/mod:findLike/mod:findLike/mod-"
 "append:choice/event/choice[1]/text"
